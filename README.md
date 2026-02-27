@@ -55,6 +55,16 @@ open dist/ReBring.dmg
 
 `Scripts/dmg.sh` always outputs the DMG to `dist/ReBring.dmg`.
 
+### If macOS blocks opening ReBring
+
+If macOS says it cannot verify ReBring is free of malware, this is because local builds are ad-hoc signed.
+
+```bash
+xattr -dr com.apple.quarantine /Applications/ReBring.app
+```
+
+This removes the quarantine flag added by Gatekeeper so the app can launch.
+
 ## Run from Source (Dev)
 
 ```bash
