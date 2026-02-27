@@ -1,0 +1,21 @@
+# Build artifacts
+.build/
+dist/*
+!dist/ReBring.dmg
+
+# Xcode / SwiftPM user data
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.swiftpm/xcode/package.xcworkspace/
+.swiftpm/configuration/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
